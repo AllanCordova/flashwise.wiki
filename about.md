@@ -1,4 +1,6 @@
-# Sobre FlashWise
+# FlashWise
+
+Bem-vindo ao **Wiki oficial do FlashWise**! Este documento detalha o propósito, as funcionalidades e os aspectos técnicos do projeto.
 
 ## Tema
 
@@ -20,11 +22,7 @@ FlashWise é uma aplicação web que utiliza o método de repetição espaçada 
 - Interface amigável e intuitiva.
 - Estatísticas de desempenho para acompanhar o progresso do usuário.
 - Criações personalizadas de flashcards com imagens, audios e vídeos.
-- # Importação automática de conteúdos com inteligência artificial.
-
-# FlashWise
-
-Bem-vindo ao **Wiki oficial do FlashWise**! Este documento detalha o propósito, as funcionalidades e os aspectos técnicos do projeto.
+- Importação automática de conteúdos com inteligência artificial.
 
 ## 3. Impacto Esperado
 
