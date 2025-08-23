@@ -33,3 +33,4 @@ Com a implementação do FlashWise, se espera que os usuários tenham uma gestã
 - **Backend:** PHP
 - **Frontend:** React
 - **Banco de Dados:** MySQL
+- **Desenvolvimento Padronizado:** Docker e Docker Compose
