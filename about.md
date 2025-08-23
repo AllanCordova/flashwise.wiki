@@ -2,11 +2,11 @@
 
 Bem-vindo ao **Wiki oficial do FlashWise**! Este documento detalha o propósito, as funcionalidades e os aspectos técnicos do projeto.
 
-## Tema
+## 1. Tema
 
 Um Sistema de repetição espaçada, baseado na curva de esquecimento de Ebbinghaus, para ajudar na memorização de informações.
 
-## Descrição
+## 2. Descrição
 
 FlashWise é uma aplicação web que utiliza o método de repetição espaçada para otimizar o processo de memorização. Inspirado na curva de esquecimento de Ebbinghaus, o sistema apresenta cartões de estudo (flashcards) em intervalos estratégicos, ajudando os usuários a reter informações de forma mais eficaz, sendo por sua vez esses flashcards organizados em decks e os decks em categorias por tema.
 
