@@ -6,19 +6,19 @@ Esta página documenta os fluxos de atividades para as principais funcionalidade
 
 As atividades essenciais modeladas para o sistema incluem:
 
-* **Criação de Flash Cards:** O processo pelo qual o usuário insere o conteúdo de um novo cartão de estudo, com validação em tempo real para habilitar o salvamento.
+* **Criação de Flash Cards:** O processo pelo qual o usuário insere o conteúdo de um novo cartão de estudo, preenchendo tanto a parte da frente do card como o verso, e após isto salva o card em um deck.
 * **Montagem de Decks:** O fluxo para que o usuário possa criar e nomear novos baralhos, organizando-os em categorias.
 * **Compartilhamento e Importação de Decks:** As ações de exportar um deck para um arquivo compartilhável e de importar um deck a partir de um arquivo externo.
 
 ---
 
-## 1. Criação de Flash Cards
-
-<img width="769" height="522" alt="image" src="https://github.com/user-attachments/assets/84af4bd2-9aa1-4c0a-ba3d-7d75396fb66c" />
-
-## 2. Montar/Criar Decks
+## 1. Montar/Criar Decks
 
 <img width="799" height="603" alt="image" src="https://github.com/user-attachments/assets/607c4e38-bb2f-4d0e-b61f-640aa29de834" />
+
+## 2. Criação de Flash Cards
+
+<img width="769" height="522" alt="image" src="https://github.com/user-attachments/assets/84af4bd2-9aa1-4c0a-ba3d-7d75396fb66c" />
 
 ## 3. Exportar Decks
 
