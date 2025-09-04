@@ -14,16 +14,16 @@ As atividades essenciais modeladas para o sistema incluem:
 
 ## 1. Criação de Flash Cards
 
-<img width="635" height="503" alt="image" src="https://github.com/user-attachments/assets/a937237c-1815-4c59-bed9-1c7edd361f76" />
+<img width="769" height="522" alt="image" src="https://github.com/user-attachments/assets/84af4bd2-9aa1-4c0a-ba3d-7d75396fb66c" />
 
 ## 2. Montar/Criar Decks
 
-<img width="1428" height="599" alt="image" src="https://github.com/user-attachments/assets/10730ddb-2821-4713-9d5e-0699a9480405" />
+<img width="799" height="603" alt="image" src="https://github.com/user-attachments/assets/607c4e38-bb2f-4d0e-b61f-640aa29de834" />
 
 ## 3. Exportar Decks
 
-<img width="747" height="613" alt="image" src="https://github.com/user-attachments/assets/5d1fcb12-81ea-4ed4-a4e1-97263b07a601" />
+<img width="460" height="445" alt="image" src="https://github.com/user-attachments/assets/4f0989b1-ea20-4d98-bce9-badb2953c287" />
 
 ## 4. Importar Decks
 
-<img width="1398" height="634" alt="image" src="https://github.com/user-attachments/assets/107603f2-d456-4651-a3de-d098a479326d" />
+<img width="814" height="552" alt="image" src="https://github.com/user-attachments/assets/eb1c60e6-28f2-4a40-ae5e-da6d3e0be818" />
