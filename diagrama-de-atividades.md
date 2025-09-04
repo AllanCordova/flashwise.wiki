@@ -26,4 +26,5 @@ As atividades essenciais modeladas para o sistema incluem:
 
 ## 4. Importar Decks
 
-<img width="814" height="552" alt="image" src="https://github.com/user-attachments/assets/eb1c60e6-28f2-4a40-ae5e-da6d3e0be818" />
+<img width="821" height="508" alt="image" src="https://github.com/user-attachments/assets/be0f8fda-4724-4fa4-b413-9ce059c26702" />
+
