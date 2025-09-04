@@ -6,8 +6,8 @@ Esta página documenta os fluxos de atividades para as principais funcionalidade
 
 As atividades essenciais modeladas para o sistema incluem:
 
+* **Montagem de Decks:** Este é o processo no qual o usuário pode criar e nomear novos baralhos, organizando-os em categorias.
 * **Criação de Flash Cards:** O processo pelo qual o usuário insere o conteúdo de um novo cartão de estudo, preenchendo tanto a parte da frente do card como o verso, e após isto salva o card em um deck.
-* **Montagem de Decks:** O fluxo para que o usuário possa criar e nomear novos baralhos, organizando-os em categorias.
 * **Compartilhamento e Importação de Decks:** As ações de exportar um deck para um arquivo compartilhável e de importar um deck a partir de um arquivo externo.
 
 ---
