@@ -14,7 +14,7 @@ As atividades essenciais modeladas para o sistema incluem:
 
 ## 1. Criação de Flash Cards
 
-<img width="1290" height="770" alt="image" src="https://github.com/user-attachments/assets/cc6dc824-c438-4773-8636-591482f1a651" />
+<img width="635" height="503" alt="image" src="https://github.com/user-attachments/assets/a937237c-1815-4c59-bed9-1c7edd361f76" />
 
 ## 2. Montar/Criar Decks
 
