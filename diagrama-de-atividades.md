@@ -28,3 +28,6 @@ As atividades essenciais modeladas para o sistema incluem:
 
 <img width="821" height="508" alt="image" src="https://github.com/user-attachments/assets/be0f8fda-4724-4fa4-b413-9ce059c26702" />
 
+## Vídeo apresentação 
+
+[acesse aqui](https://www.youtube.com/watch?v=IG5mKljBImk)
