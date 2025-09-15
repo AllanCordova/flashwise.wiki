@@ -1,5 +1,7 @@
 # Bem-vindo ao Flash Wise
 
-**1.** [Descrição](https://github.com/AllanCordova/flashwise/wiki/about)              
-**2.** [Mantenedores](https://github.com/AllanCordova/flashwise/wiki/mantenedores)              
-**3.** [Diagrama de Atividades](https://github.com/AllanCordova/flashwise/wiki/diagrama-de-atividades)           
+seu, app de revisão espaçada, baseado na curva de aprendizado, com o objetivo de auxiliar, a levar suas memorias ao longo prazo, pode ser usado para qualquer assunto e tema, com alguns minutos por dia, você nunca mais se esquecera do que estudar!
+
+**1.** [**Descrição do Sistema**](https://github.com/AllanCordova/flashwise/wiki/about)              
+**2.** [**Mantenedores**](https://github.com/AllanCordova/flashwise/wiki/mantenedores)              
+**3.** [**Diagrama de Atividades**](https://github.com/AllanCordova/flashwise/wiki/diagrama-de-atividades)           
