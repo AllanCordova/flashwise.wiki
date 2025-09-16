@@ -1,6 +1,6 @@
 # Bem-vindo ao Flash Wise
 
-seu, app de revisão espaçada, baseado na curva de aprendizado, com o objetivo de auxiliar, a levar suas memorias ao longo prazo, pode ser usado para qualquer assunto e tema, com alguns minutos por dia, você nunca mais se esquecera do que estudar!
+Seu, app de revisão espaçada, baseado na curva de aprendizado, com o objetivo de auxiliar, a levar suas memorias ao longo prazo, pode ser usado para qualquer assunto e tema, com alguns minutos por dia, você nunca mais se esquecera do que estudar!
 
 **1.** [**Descrição do Sistema**](https://github.com/AllanCordova/flashwise/wiki/about)              
 **2.** [**Mantenedores**](https://github.com/AllanCordova/flashwise/wiki/mantenedores)              
