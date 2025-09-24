@@ -8,6 +8,6 @@ Para o funcionamento do sistema, é preciso modelar as seguintes entidades princ
 * **Review:** Tabela usada pelo algoritmo de espaçamento, para sugestão de revisão dos cards.
 ## Diagrama Entidade-Relacionamento
 
-Abaixo está o diagrama que descreve as relações entre as tabelas.
+[Acessar modelagem de dados!](https://drawsql.app/teams/utfpr-14/diagrams/flash-wise/embed)
 
-![Diagrama relacional do banco de dados](https://res.cloudinary.com/dbd51yqaz/image/upload/v1758155779/modelo-dados_urzirx.png)
+![Diagrama ilustrado dos relacionamentos de dados](https://res.cloudinary.com/dbd51yqaz/image/upload/v1758720437/modelagemDados_gvbqxm.png)
