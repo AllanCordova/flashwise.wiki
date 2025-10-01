@@ -1,4 +1,4 @@
-# Auth admin e user
+# Autenticação entre usuário e administradores
 
 O propósito da Área Administrativa é fornecer uma interface centralizada e segura para a gestão completa do sistema. Através dela, administradores autorizados podem supervisionar e controlar as principais operações da plataforma, garantindo seu funcionamento adequado, segurança e organização.
 
