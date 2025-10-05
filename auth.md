@@ -24,6 +24,3 @@ Todas as permissões de um Usuário Padrão.
 Acessar a Área Administrativa.
 Visualizar e gerenciar a conta de qualquer usuário no sistema.
 Gerenciar todo o conteúdo compartilhado (baralhos públicos).
-
-## Link para implementação dessa funcionalidade
-[acessar](url)
