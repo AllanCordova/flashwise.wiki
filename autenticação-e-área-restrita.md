@@ -2,7 +2,7 @@
 
 ## Vídeo Explicativo
 
-...
+[https://www.youtube.com/watch?v=M7QPgExGpmk](https://www.youtube.com/watch?v=M7QPgExGpmk)
 
 ## Informações da entrega
 
