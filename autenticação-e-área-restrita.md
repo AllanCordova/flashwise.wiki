@@ -65,3 +65,6 @@ PHPSTAN
 ```
 ./run phpstan  
 ```
+
+### Mais Informações
+Para uma explicação mais detalhada sobre os usuários admin e user clique [aqui](https://github.com/AllanCordova/flashwise/wiki/auth)
