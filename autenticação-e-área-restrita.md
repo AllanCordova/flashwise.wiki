@@ -67,4 +67,4 @@ PHPSTAN
 ```
 
 ### Mais Informações
-Para uma explicação mais detalhada sobre os usuários admin e user clique [aqui](https://github.com/AllanCordova/flashwise/wiki/auth)
+Para uma explicação mais detalhada sobre os usuários admin e padrão clique [aqui](https://github.com/AllanCordova/flashwise/wiki/auth)
