@@ -6,4 +6,5 @@ Seu, app de revisão espaçada, baseado na curva de aprendizado, com o objetivo 
 **2.** [**Mantenedores**](https://github.com/AllanCordova/flashwise/wiki/mantenedores)              
 **3.** [**Diagrama de Atividades**](https://github.com/AllanCordova/flashwise/wiki/diagrama-de-atividades)           
 **4.** [**Modelagem do banco de dados**](https://github.com/AllanCordova/flashwise/wiki/modelo-de-banco-de-dados)      
-**5.** [**Autenticação e Área Restrita**](https://github.com/AllanCordova/flashwise/wiki/autentica%C3%A7%C3%A3o-e-%C3%A1rea-restrita)              
+**5.** [**Autenticação e Área Restrita**](https://github.com/AllanCordova/flashwise/wiki/autentica%C3%A7%C3%A3o-e-%C3%A1rea-restrita)     
+**6.** [**CRUD Completo do Sistema**](https://github.com/AllanCordova/flashwise/wiki/crud)                
