@@ -11,7 +11,7 @@
 * Isolamento de dados por usuário (cada usuário gerencia apenas seus próprios recursos)
 
 ### PRs da Entrega
-[CRUD de Decks e Cards com Isolamento de Dados por Usuário](https://github.com/AllanCordova/flashwise/pull/X)
+[CRUD de Decks e Cards com Isolamento de Dados por Usuário](https://github.com/AllanCordova/flashwise/pull/34)
   
 ### Dados dos usuários
 Para os dados de usuários foi criado um populate que cria um administrador e cinco usuários normais.  
