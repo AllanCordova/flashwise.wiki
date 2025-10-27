@@ -1,5 +1,5 @@
 ### Vídeo Explicativo
-[Em desenvolvimento]
+[Assista Aqui](https://www.youtube.com/watch?v=oYEuBBinjNY)
 
 ## Informações da entrega
 ### Sobre
