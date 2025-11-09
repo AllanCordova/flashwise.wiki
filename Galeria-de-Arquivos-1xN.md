@@ -13,7 +13,7 @@ _[Link do vídeo será adicionado aqui]_
 * Testes das classes
 
 ### PRs da Entrega
-[Galeria de Arquivos 1:N](https://github.com/PHChemin/flashwise/pull/XX)  
+[Galeria de Arquivos 1:N](https://github.com/AllanCordova/flashwise/pull/39)  
   
 ### Dados dos usuários
 Para os dados de usuários e decks foram criados populates. Neste populate é criado 2 usuários com diferentes quantidades de decks.  
