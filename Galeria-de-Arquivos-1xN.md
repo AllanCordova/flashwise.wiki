@@ -1,6 +1,6 @@
-## Vídeo
-### Explicativo
-_[Link do vídeo será adicionado aqui]_
+## Vídeo Explicativo
+
+[Acesse o vídeo aqui!](https://www.youtube.com/watch?v=ctLoGqAjjYg)
 
 ## Informações da entrega
 ### Sobre
