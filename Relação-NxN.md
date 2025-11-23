@@ -16,7 +16,7 @@
 * Testes de Browser, Controller, Model e Service
 
 ### PRs da Entrega
-[Implementação de Compartilhamento de Decks](https://github.com/[SEU-USUARIO]/flashwise/pull/1)
+[Implementação de Compartilhamento de Decks](https://github.com/AllanCordova/flashwise/pull/46)
   
 ### Dados dos usuários
 Para os dados de usuário foi criado um populate, onde são criados usuários com decks pré-populados para teste.
